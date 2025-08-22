@@ -1,0 +1,88 @@
+.attribution {
+    font-size: 11px;
+    text-align: center;
+    margin-top: 8px;
+}
+
+.attribution a {
+    color: hsl(228, 45%, 44%);
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    flex-direction: column;
+    background-color: hsl(47, 88%, 63%);
+}
+
+.yellowbutton {
+    background-color: hsl(47, 88%, 63%);
+    display: inline-block;
+    padding: 5px 12px;
+    font-size: 14px;
+    font-weight: bold;
+    border-radius: 5px;
+    margin: 10px 0 0 0px;
+    width: 55px;
+}
+
+.publish {
+    font-size: 15px;
+    padding: 0px;
+    margin: 5px 0px 0px 0px;
+    font-weight: lighter;
+}
+
+p {
+    margin: 10px 0px 0px 0px;
+    font-weight: lighter;
+
+}
+
+.title {
+    margin: 9px 0px 0px 0px;
+    font-weight: bolder;
+    font-family:Arial, Helvetica, sans-serif
+}
+
+.card {
+    background-color: white;
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    width: 400px;
+    border-radius: 20px;
+    border: 1px solid black;
+    border-right: 10px solid black;
+    border-bottom: 10px solid black;
+    padding: 20px;
+    gap: 10px;
+}
+
+img {
+    height: 200px;
+    margin-top: 20px;
+}
+
+.greg {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.greg img {
+    margin: 0px;
+    height: 30px;
+    width: 30px;
+    border-radius: 50%;
+}
+
+.background {
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+    margin-top: 0px;
+}
